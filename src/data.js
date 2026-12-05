@@ -4,7 +4,7 @@ export const projects = [
     type: "Scopely",
     date: "Present",
     description:
-      "Core and meta-game improvements, cosmetics, and quick messages. Solo and social minigame experiences, including Blocks Boutique.",
+      "Solo and social minigames, including key pieces that shipped in Blocks Boutique. Core and meta-game updates, cosmetics, and quick messages.",
     link: "https://www.monopolygo.com",
     header: "./mgo.webp",
     tags: ["Unity", "C#", ".NET", "MVVM", "AWS"],
@@ -14,7 +14,7 @@ export const projects = [
     type: "Scopely",
     date: "Fall 2023",
     description:
-      "Bespoke CMS, backend migration tooling, and complete frontend revamp",
+      "A rebuilt web portal, a custom CMS, and tools to move the backend.",
     link: "https://www.kingdommaker.com",
     header:"./km.webp",
     tags: ["Typescript", "React", "Koa.js", "Redux", "AWS", "Redis"],
@@ -24,7 +24,7 @@ export const projects = [
     type: "Personal Project",
     date: "In Development",
     description:
-      "Online multiplayer turn-based fighting game for mobile platforms",
+      "An online fighter for mobile, played one turn at a time.",
     link: "https://www.github.com/cboveda/ProjectYOMI",
     header:"./yomi.webp",
     tags: ["Unity", "C#", "Unity Netcode", "Unity Game Services"],
@@ -34,7 +34,7 @@ export const projects = [
     type: "Capstone Project",
     date: "Spring 2022",
     description:
-      "Web-based educational game that features five unique mini-games and an engaging narrative campaign",
+      "Build a spacecraft, launch it, and study an asteroid. Five minigames tell the story of the Psyche mission in your browser.",
     link: "https://www.github.com/cboveda/2021_20G_Web-Based-Game_Far-Flung",
     header:"./psyche.png",
     tags: ["Unity", "C#", "CI/CD", "Unit Testing"],

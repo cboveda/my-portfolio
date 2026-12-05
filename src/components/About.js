@@ -5,22 +5,18 @@ export default function About() {
     <section id="about" className="page-width about" aria-labelledby="intro-title">
       <div className="intro">
         <h1 id="intro-title" className="intro-title">
-          Hello, I'm <span>Chris.</span>
+          Hi, I’m <span>Chris.</span>
         </h1>
-        <p className="intro-tagline">I love to solve problems.</p>
+        <p className="intro-tagline">I make minigames for MONOPOLY GO! at Scopely.</p>
         <ul className="intro-bio">
           <li>
-            I build minigames for MONOPOLY GO! at Scopely, where I developed and
-            shipped key parts of Blocks Boutique.
+            Before games, I spent over a decade in packaging engineering and
+            management, supporting the aerospace, semiconductor, and medical
+            industries.
           </li>
           <li>
-            I came to game development from packaging engineering, where I spent
-            more than a decade as an engineer and manager supporting the
-            aerospace, semiconductor, and medical industries.
-          </li>
-          <li>
-            I graduated summa cum laude from Arizona State University in December
-            2022 with a B.S. in Software Engineering.
+            Arizona State University · B.S. in Software Engineering · December
+            2022 · summa cum laude
           </li>
         </ul>
         <a className="work-link" href="#projects">
