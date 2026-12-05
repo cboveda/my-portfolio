@@ -11,12 +11,12 @@
 }
 
 :root {
-  --paper: #f5f1f8;
+  --paper: #faf5e9;
   --white: #fffcf6;
-  --ink: #201e2d;
+  --ink: #181c27;
   --muted: #50525c;
-  --primary: #4132a8;
-  --highlight: #a6f2ce;
+  --primary: #2144cf;
+  --highlight: #ffc64d;
   --display: "Space Grotesk", Arial, sans-serif;
   --mono: ui-monospace, "Courier New", monospace;
   --gutter: clamp(1.25rem, 5vw, 4.5rem);
