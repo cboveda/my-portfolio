@@ -257,12 +257,17 @@ body {
 }
 
 .project-art {
+  position: relative;
+  flex: none;
+  overflow: hidden;
   aspect-ratio: 2 / 1;
   border-bottom: 2px solid var(--ink);
   background: var(--ink);
 }
 
 .project-art img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
