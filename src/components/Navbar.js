@@ -1,42 +1,25 @@
 import React from "react";
-import { FaGithub, FaLinkedin, FaDev } from "react-icons/fa";
-import { GrMail } from "react-icons/gr";
+import { FaDev, FaGithub, FaLinkedin } from "react-icons/fa";
 
 export default function Navbar() {
   return (
-    <header className="bg-header md:sticky top-0 z-10">
-      <div className="container mx-auto flex flex-wrap p-5 px-10 flex-col md:flex-row items-center text-background xl:w-[1280px]">
-        <p className="title-font mb-4 md:mb-0 font-bold">
-          <a
-            href="#about"
-            className="text-2xl hover:text-primary transition-colors duration-300 ease-in-out"
-          >
-            Chris Boveda
-          </a>
-        </p>
-        <nav className="md:mr-auto md:ml-5 md:pt-1 md:pl-4 font-medium">
-          <a
-            href="#endorsements"
-            className="mr-5 hover:text-primary transition-colors duration-300 ease-in-out"
-          >
-            Endorsements
-          </a>
-          <a
-            href="#projects"
-            className="hover:text-primary transition-colors duration-300 ease-in-out"
-          >
-            Projects
-          </a>
+    <header className="site-header">
+      <a className="skip-link" href="#main">Skip to content</a>
+      <div className="page-width header-inner">
+        <a className="site-name" href="#about">Chris Boveda</a>
+        <nav className="section-nav" aria-label="Sections">
+          <a href="#projects">Projects</a>
+          <a href="#endorsements">Endorsements</a>
         </nav>
-        <nav className="flex mt-5 md:mt-0">
-          <a href="https://github.com/cboveda">
-            <FaGithub className="hover:text-primary relative text-2xl mr-5 transition-colors duration-300 ease-in-out" />
+        <nav className="social-nav" aria-label="Social profiles">
+          <a href="https://github.com/cboveda" aria-label="GitHub">
+            <FaGithub aria-hidden="true" />
           </a>
-          <a href="https://www.linkedin.com/in/chris-boveda/">
-            <FaLinkedin className="hover:text-primary relative text-2xl mr-5 transition-colors duration-300 ease-in-out" />
+          <a href="https://www.linkedin.com/in/chris-boveda/" aria-label="LinkedIn">
+            <FaLinkedin aria-hidden="true" />
           </a>
-          <a href="https://dev.to/cboveda">
-            <FaDev className="hover:text-primary relative text-2xl transition-colors duration-300 ease-in-out" />
+          <a href="https://dev.to/cboveda" aria-label="DEV">
+            <FaDev aria-hidden="true" />
           </a>
         </nav>
       </div>

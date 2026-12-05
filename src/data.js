@@ -1,10 +1,10 @@
 export const projects = [
   {
-    title: "Monopoly Go!",
+    title: "MONOPOLY GO!",
     type: "Scopely",
     date: "Present",
     description:
-      "Core experience and quality improvements on the client development team",
+      "Improved the core experience and quality of the game client. On the minigames team, I developed and shipped key parts of Blocks Boutique.",
     link: "https://www.monopolygo.com",
     header: "./mgo.webp",
     tags: ["Unity", "C#", "MVVM"],
