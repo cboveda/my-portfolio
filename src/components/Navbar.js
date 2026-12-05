@@ -9,7 +9,7 @@ export default function Navbar() {
         <a className="site-name" href="#about">Chris Boveda</a>
         <nav className="section-nav" aria-label="Sections">
           <a href="#projects">Work</a>
-          <a href="#endorsements">Kind words</a>
+          <a href="#endorsements">Endorsements</a>
         </nav>
         <nav className="social-nav" aria-label="Social profiles">
           <a href="https://github.com/cboveda" aria-label="GitHub">

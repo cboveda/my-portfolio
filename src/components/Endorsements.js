@@ -19,7 +19,7 @@ export default function Endorsements() {
       aria-labelledby="endorsements-title"
     >
       <div className="page-width">
-        <h2 id="endorsements-title" className="section-title">Kind words</h2>
+        <h2 id="endorsements-title" className="section-title">Endorsements</h2>
         <div className="endorsement-grid">
           {endorsements.map((endorsement, index) => {
             const expanded = expandedEndorsements[index];
