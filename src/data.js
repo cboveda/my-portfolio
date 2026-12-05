@@ -4,7 +4,7 @@ export const projects = [
     type: "Scopely",
     date: "Present",
     description:
-      "Solo and social minigames, including key pieces that shipped in Blocks Boutique. Core and meta-game updates, cosmetics, and quick messages.",
+      "Solo and social minigames, including Blocks Boutique. Core and meta-game updates, cosmetics, and quick messages.",
     link: "https://www.monopolygo.com",
     header: "./mgo.webp",
     tags: ["Unity", "C#", ".NET", "MVVM", "AWS"],
