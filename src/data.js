@@ -4,10 +4,10 @@ export const projects = [
     type: "Scopely",
     date: "Present",
     description:
-      "Improved the core experience and quality of the game client. On the minigames team, I developed and shipped key parts of Blocks Boutique.",
+      "Core and meta-game improvements, cosmetics, and quick messages. Solo and social minigame experiences, including Blocks Boutique.",
     link: "https://www.monopolygo.com",
     header: "./mgo.webp",
-    tags: ["Unity", "C#", "MVVM"],
+    tags: ["Unity", "C#", ".NET", "MVVM", "AWS"],
   },
   {
     title: "Kingdom Maker - Web Portal",
