@@ -344,15 +344,26 @@ body {
   flex-wrap: wrap;
   gap: 0.5rem;
   align-items: center;
+  width: 100%;
   color: var(--muted);
   font: 700 0.75rem / 1.5 var(--mono);
   text-transform: uppercase;
 }
 
-.project-meta span {
+.project-status {
   padding: 0.125rem 0.375rem;
   color: var(--ink);
   background: var(--highlight);
+}
+
+.project-mark {
+  flex: none;
+  width: 0.75rem;
+  height: 0.75rem;
+  margin-inline-start: auto;
+  background:
+    linear-gradient(var(--primary), var(--primary)) center / 100% 2px no-repeat,
+    linear-gradient(var(--primary), var(--primary)) center / 2px 100% no-repeat;
 }
 
 .project-copy h3 {
@@ -489,6 +500,11 @@ body {
   }
 }
 
+@keyframes project-mark-turn {
+  0%, 100% { transform: rotate(0deg); }
+  40%, 60% { transform: rotate(45deg); }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .portrait::before {
     animation: portrait-backing 360ms cubic-bezier(0.2, 0.65, 0.35, 1);
@@ -508,6 +524,10 @@ body {
 
   .portrait-registration span:nth-child(4) {
     animation-delay: 215ms;
+  }
+
+  .project-mark[data-entered] {
+    animation: project-mark-turn 420ms ease-in-out;
   }
 
   .project-art img {
