@@ -23,14 +23,22 @@ export default function About() {
           View work <span aria-hidden="true">↓</span>
         </a>
       </div>
-      <div className="portrait-frame">
-        <img
-          src="./headshot3.webp"
-          alt="Chris Boveda"
-          width="1663"
-          height="1663"
-          fetchPriority="high"
-        />
+      <div className="portrait">
+        <div className="portrait-registration" aria-hidden="true">
+          <span>+</span>
+          <span>+</span>
+          <span>+</span>
+          <span>+</span>
+        </div>
+        <div className="portrait-frame">
+          <img
+            src="./headshot3.webp"
+            alt="Chris Boveda"
+            width="1663"
+            height="1663"
+            fetchPriority="high"
+          />
+        </div>
       </div>
     </section>
   );

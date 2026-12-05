@@ -24,7 +24,7 @@ export default function Projects() {
                 </ul>
                 <a className="project-link" href={project.link}>
                   <span>{project.link.replace(/^https:\/\/(www\.)?/, "")}</span>
-                  <span aria-hidden="true">↗</span>
+                  <span className="project-link-arrow" aria-hidden="true">↗</span>
                 </a>
               </div>
             </article>
