@@ -10,17 +10,17 @@ export default function About() {
         <p className="intro-tagline">I love to solve problems.</p>
         <ul className="intro-bio">
           <li>
-            I’m an engineer on Scopely’s MONOPOLY GO! minigames team, where I
-            developed and shipped key parts of Blocks Boutique.
+            I build minigames for MONOPOLY GO! at Scopely, where I developed and
+            shipped key parts of Blocks Boutique.
           </li>
           <li>
-            I spent more than a decade in packaging engineering, including as a
-            manager, supporting the aerospace, semiconductor, and medical
-            industries.
+            I came to game development from packaging engineering, where I spent
+            more than a decade as an engineer and manager supporting the
+            aerospace, semiconductor, and medical industries.
           </li>
           <li>
-            I earned a B.S. in Software Engineering from Arizona State University,
-            graduating summa cum laude in December 2022.
+            I graduated summa cum laude from Arizona State University in December
+            2022 with a B.S. in Software Engineering.
           </li>
         </ul>
         <a className="work-link" href="#projects">
